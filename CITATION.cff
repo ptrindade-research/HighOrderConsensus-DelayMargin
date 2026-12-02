@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "HighOrderConsensus-DelayMargin"
+type: software
+license: BSD-3-Clause
+repository-code: "https://github.com/ptrindade-research/HighOrderConsensus-DelayMargin"
+authors:
+  - family-names: Trindade
+    given-names: Pedro
+    orcid: "https://orcid.org/0000-0003-1126-1188"
+preferred-citation:
+  type: article
+  title: "Delay-margin design in consensus for high-order integrator agents"
+  authors:
+    - family-names: Trindade
+      given-names: Pedro
+      orcid: "https://orcid.org/0000-0003-1126-1188"
+    - family-names: Batista
+      given-names: Pedro
+    - family-names: Cunha
+      given-names: Rita
+  journal: "Automatica"
+  volume: 174
+  start: "112173"
+  year: 2025
+  doi: "10.1016/j.automatica.2025.112173"
